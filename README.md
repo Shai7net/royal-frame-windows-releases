@@ -3,6 +3,18 @@
 Downloads for Royal Frame on Windows. **There is no source code in this repository**, and that is
 deliberate rather than an omission.
 
+## Installing
+
+Download `RoyalFrameSetup.exe` from the latest release and run it. That is the whole procedure.
+
+It installs the program to `C:\Program Files\Royal Frame`, records that location so the screensaver
+can find its artwork, and copies the screensaver where Windows lists it. It asks for administrator
+rights once, because Windows only offers screensavers that live in `System32`.
+
+Uninstalling is through the ordinary Windows list of installed programs. It deliberately leaves your
+settings, your Home pairing and any downloaded shared media alone: removing a screensaver is not a
+request to forget which Home this machine belongs to.
+
 ## Why a second repository
 
 The application checks for updates by reading this repository's releases. Reading a *private*
@@ -16,17 +28,9 @@ protect — and the application needs no credential at all to check for a new ve
 
 The source lives in a private repository and stays there.
 
-## Installing
-
-Download `RoyalFrame.scr` and `RoyalFrame.exe` from the latest release, then run
-`install-screensaver.ps1` from the same release. It asks for administrator rights once, because
-Windows only lists screensavers that live in `System32`.
-
-The installer puts the program in `C:\Program Files\Royal Frame`, records that location so the
-screensaver can find its artwork, and copies the `.scr` where Windows will list it.
-
 ## A note on the SmartScreen warning
 
-Until code signing is in place, Windows SmartScreen and some antivirus products will warn about these
-files. An unsigned `.scr` is the file type they flag hardest. The warning is accurate — the files
-are unsigned — and it will go away when a certificate is in place, not before.
+Until code signing is in place, Windows SmartScreen and some antivirus products will warn about this
+installer. An unsigned installer that writes to `System32` is the shape they flag hardest. The
+warning is accurate — the file is unsigned — and it will go away when a certificate is in place, not
+before.
